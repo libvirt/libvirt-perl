@@ -4171,6 +4171,10 @@ The domain was stopped due to a snapshot
 
 The secure domain stopped to be recreated for a reboot
 
+=item Sys::Virt::Domain::EVENT_STOPPED_REBOOT
+
+The host/guest reboot triggered recreation
+
 =back
 
 =item Sys::Virt::Domain::EVENT_SHUTDOWN
