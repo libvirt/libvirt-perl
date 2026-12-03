@@ -1,6 +1,6 @@
 Revision history for perl module Sys::Virt
 
-12.10.0 2026-12-00
+12.10.0 2026-12-03
 
  - Add VIR_DOMAIN_EVENT_STOPPED_REBOOT constant
 
