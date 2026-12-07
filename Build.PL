@@ -94,7 +94,7 @@ my $b = Module::Build->new(
             license => "http://www.gnu.org/licenses/gpl.html",
             homepage =>  "http://libvirt.org/",
             repository => "https://gitlab.com/libvirt/libvirt-perl",
-            MailingList => "http://www.redhat.com/mailman/listinfo/libvir-list",
+            MailingList => "https://libvirt.org/contact.html#mailing-lists",
         },
     },
     PL_files => { 'perl-Sys-Virt.spec.PL' => 'perl-Sys-Virt.spec' },
