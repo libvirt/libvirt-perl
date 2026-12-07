@@ -2,7 +2,7 @@ Revision history for perl module Sys::Virt
 
 13.0.0 2027-01-00
 
- - XXX
+ - Add VIR_DOMAIN_STATS_PANIC and related constants
 
 12.10.0 2026-12-03
 

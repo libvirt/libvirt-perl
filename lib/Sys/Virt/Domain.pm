@@ -6232,6 +6232,91 @@ parameter name, and this data type suffix.
 
 =back
 
+=item Sys::Virt::Domain::STATS_PANIC
+
+Hypervisor provided details of the last guest panic, if any. They are
+preserved across guest reboots and crash restarts, and are only cleared
+when the domain is started.
+
+=over 4
+
+=item Sys::Virt::Domain::STATS_PANIC_TYPE
+
+The type of the guest panic information as a string. The currently
+known values are 'hyper-v', 's390', 'tdx' and 'sev'. More values may
+be added if hypervisors report new panic information types, so
+clients must ignore types they do not know. The other
+STATS_PANIC_* fields reported depend on this type.
+
+=item Sys::Virt::Domain::STATS_PANIC_HYPERV_ARG1
+
+The first Hyper-V crash parameter (HV_X64_MSR_CRASH_P0), usually the
+guest bug check code, as unsigned long long.
+
+=item Sys::Virt::Domain::STATS_PANIC_HYPERV_ARG2
+
+The second Hyper-V crash parameter (HV_X64_MSR_CRASH_P1) as unsigned
+long long.
+
+=item Sys::Virt::Domain::STATS_PANIC_HYPERV_ARG3
+
+The third Hyper-V crash parameter (HV_X64_MSR_CRASH_P2) as unsigned long
+long.
+
+=item Sys::Virt::Domain::STATS_PANIC_HYPERV_ARG4
+
+The fourth Hyper-V crash parameter (HV_X64_MSR_CRASH_P3) as unsigned
+long long.
+
+=item Sys::Virt::Domain::STATS_PANIC_HYPERV_ARG5
+
+The fifth Hyper-V crash parameter (HV_X64_MSR_CRASH_P4) as unsigned long
+long.
+
+=item Sys::Virt::Domain::STATS_PANIC_S390_CORE
+
+The s390 CPU core that triggered the panic as unsigned int.
+
+=item Sys::Virt::Domain::STATS_PANIC_S390_PSW_MASK
+
+The s390 program status word mask at the time of the panic as unsigned
+long long.
+
+=item Sys::Virt::Domain::STATS_PANIC_S390_PSW_ADDR
+
+The s390 program status word address at the time of the panic as
+unsigned long long.
+
+=item Sys::Virt::Domain::STATS_PANIC_S390_REASON
+
+The reason of the s390 panic as a string, as reported by the hypervisor.
+
+=item Sys::Virt::Domain::STATS_PANIC_TDX_ERROR_CODE
+
+The error code reported by the TDX guest as unsigned int.
+
+=item Sys::Virt::Domain::STATS_PANIC_TDX_MESSAGE
+
+The error message reported by the TDX guest as a string.
+
+=item Sys::Virt::Domain::STATS_PANIC_TDX_GPA
+
+The guest physical address of a page holding additional error
+information as unsigned long long. Only present if provided by the TDX
+guest.
+
+=item Sys::Virt::Domain::STATS_PANIC_SEV_SET
+
+The set of the AMD SEV reason code provided by the guest in the
+termination request, as unsigned int.
+
+=item Sys::Virt::Domain::STATS_PANIC_SEV_CODE
+
+The AMD SEV reason code provided by the guest in the termination
+request, as unsigned int.
+
+=back
+
 =back
 
 =head2 PROCESS SIGNALS
